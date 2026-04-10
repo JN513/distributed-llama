@@ -7,7 +7,6 @@ CXXFLAGS = -std=c++17 \
            -ffast-math \
            -funroll-loops \
            -fomit-frame-pointer \
-           -fno-exceptions \
            -fno-rtti \
            -fno-math-errno \
            -funsafe-math-optimizations \
